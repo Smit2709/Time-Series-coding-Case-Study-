@@ -10,7 +10,6 @@ Mean, Naive, Seasonal Naive, Drift, SARIMA, SARIMAX, Histogram Gradient Boosting
 ## Repository Contents
 - `Electricity_Forecasting_Improved.ipynb` — Main analysis notebook.
 - `forecasting_pipeline.py` — Python forecasting pipeline.
-- `requirements.txt` — Required dependencies.
 - `outputs/` — Generated figures, forecasts and evaluation metrics.
 
 ## How to Run
