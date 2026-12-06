@@ -1,0 +1,19 @@
+{
+  "minute_rows": 2075259,
+  "missing_by_column": {
+    "Global_active_power": 25979,
+    "Global_reactive_power": 25979,
+    "Voltage": 25979,
+    "Global_intensity": 25979,
+    "Sub_metering_1": 25979,
+    "Sub_metering_2": 25979,
+    "Sub_metering_3": 25979
+  },
+  "duplicate_timestamps": 0,
+  "first": "2006-12-16 17:24:00",
+  "last": "2010-11-26 21:02:00",
+  "hourly_rows": 34587,
+  "missing_hourly_target": 436,
+  "test_start": "2010-11-12 21:00:00",
+  "test_end": "2010-11-26 20:00:00"
+}
